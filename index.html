@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="sl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#1f4fd1">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Kolokvij SS">
+<title>Strežniški sistemi – kolokvij</title>
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="icon.svg">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="topbar">
+  <button class="icon-btn" id="backBtn" aria-label="Nazaj" hidden>‹</button>
+  <h1 id="title">Strežniški sistemi</h1>
+  <button class="icon-btn" id="themeBtn" aria-label="Preklopi temo">◐</button>
+</header>
+<main id="app"></main>
+<nav class="bottomnav">
+  <a href="#/" data-nav="home"><span>🏠</span>Domov</a>
+  <a href="#/quiz/all" data-nav="quiz"><span>✅</span>Kviz</a>
+  <a href="#/cards/all" data-nav="cards"><span>🃏</span>Kartice</a>
+  <a href="#/exam" data-nav="exam"><span>📝</span>Kolokvij</a>
+</nav>
+<script src="data/data1.js"></script>
+<script src="data/data2.js"></script>
+<script src="data/data3.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
